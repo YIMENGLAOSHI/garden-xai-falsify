@@ -1,8 +1,26 @@
 # M3 可解释 AI 忠实性证伪协议 · 千界花园（M 系）
 
+
+> [!NOTE]
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-10 · 12 次提交 · **千界花园 M3 系**
+> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+
 SHAP/LIME 等解释方法的忠实性检验：随机特征扰动/特征删除/反事实替换后解释是否稳定。
 
 **专利**：可立模板→「XAI 解释忠实性的多扰动对照判定装置」
+
+## 仓库档案
+
+| 项 | 值 |
+|---|---|
+| 一句话定位 | SHAP/LIME 等解释方法的忠实性检验：随机特征扰动/特征删除/反事实替换后解释是否稳定 |
+| 所属体系 | 千界花园 M3 系 |
+| 主语言 | Python |
+| 提交 / 最近推送 | 12 次提交 / 2026-12-10 |
+| 当前状态 | 🟢 活跃 |
+| 根目录内容 | `LICENSE/` `NOTICE.md` `docs/` `ledger/` `templates/` `tools/` |
+
+> 本仓公开的是**方法、模板与可核对记录**，不是既成结论。判定与数字以带锚点的 `docs/` / `ledger/` 记录为准；未经外部复核的主张一律默认 **Suspended**，编译或自检通过不等于语义正确。
 
 ## 🔗 关联项目
 
