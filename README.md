@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-10 · 12 次提交 · **千界花园 M3 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-xai-falsify/commits/main) · **千界花园 M3 系**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 SHAP/LIME 等解释方法的忠实性检验：随机特征扰动/特征删除/反事实替换后解释是否稳定。
 
@@ -44,7 +44,7 @@ python3 tools/m_xai.py --selftest
 
 | 项目 | 关系 |
 |---|---|
-| [garden-gatekeeper](https://github.com/yimeng2026/garden-gatekeeper) | 验收检查模式 |
-| [garden-memristor](https://github.com/yimeng2026/garden-memristor) | 器件解释对象 |
+| [garden-gatekeeper](https://github.com/YIMENGLAOSHI/garden-gatekeeper) | 验收检查模式 |
+| [garden-memristor](https://github.com/YIMENGLAOSHI/garden-memristor) | 器件解释对象 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
